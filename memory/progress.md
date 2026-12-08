@@ -57,4 +57,4 @@ One line per session, newest first.
 
 | Date | Week | What was done | Result | Next step |
 |---|---|---|---|---|
-| 2026-12-08 | 1 | Plan started. Week 1 warm-up quiz published (consent, lithium, eclampsia, Ottawa ankle, AF). Memory set up. | Quiz score not yet reported | Report the warm-up score; do the Week 1 set-up checklist; baseline mock on Saturday 12 December |
+| 2026-12-08 | 1 | Plan started. Week 1 warm-up quiz (consent, lithium, eclampsia, Ottawa ankle, AF). Memory set up. | 3/5. Missed Ottawa ankle rules and AF stroke prevention (both K) | Re-do Ottawa and AF on 9 Dec; Week 1 set-up checklist; baseline mock on Saturday 12 Dec |
