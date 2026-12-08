@@ -4,8 +4,11 @@ A 20-week, subject-by-subject study plan for the Australian Medical Council (AMC
 
 ## Contents
 
-- `amc-mcq-study/SKILL.md`: The skill. It holds the exam facts, the blueprint weights, the weekly method, the week-by-week subject plan and the rules Claude follows for daily plans and quizzes.
-- `error-log.md`: A template for logging missed questions.
+- `amc-mcq-study/SKILL.md`: The skill. It holds the exam facts, the blueprint weights, the weekly method, the week-by-week subject plan and the rules Claude follows for daily plans, quizzes and memory.
+- `amc-mcq-study/quiz-template.html`: The interactive quiz page. One question at a time, and choosing an option reveals the answer and explanation.
+- `memory/progress.md`: Start date, current week, set-up checklist, scores, weak topics and the session log.
+- `memory/error-log.md`: Every missed question, with reason code and one-line fix.
+- `memory/quiz-history.md`: Every quiz question already asked, so none are repeated.
 
 ## Plan at a glance
 
@@ -23,4 +26,8 @@ A 20-week, subject-by-subject study plan for the Australian Medical Council (AMC
 
 ## Using it as a Claude skill
 
-Add the `amc-mcq-study` folder as a skill. Then ask Claude things like "What do I study this week?", "Quiz me on antenatal care" or "I scored 58% on surgery, adjust the plan".
+Add the `amc-mcq-study` folder as a skill. Then ask Claude things like "Let's study", "What do I study this week?", "Quiz me on antenatal care" or "I scored 58% on surgery, adjust the plan".
+
+## Memory
+
+Claude reads the `memory/` folder at the start of each session and updates it at the end, so every session picks up where the last one stopped. The files live on the default branch: merge memory updates there so the next session sees them.
