@@ -50,6 +50,7 @@ Topics missed twice or more, or groups under 60%. A topic leaves this list after
 ## Preferences
 
 - **Quizzes:** Interactive, one question at a time. Choosing an option reveals the answer and explanation.
+- **Memory saves:** Merge memory updates into `main` automatically (open a pull request and merge it), but only when the commit changes nothing outside `memory/`. Anything else needs a yes first.
 
 ## Session log
 
