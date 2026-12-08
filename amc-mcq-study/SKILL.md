@@ -1,6 +1,6 @@
 ---
 name: amc-mcq-study
-description: Birkneh's 20-week, subject-by-subject study plan for the AMC CAT MCQ exam. Use when he asks what to study today or this week, wants an AMC quiz on a subject, reports a score or a missed topic, or needs the plan adjusted.
+description: Birkneh's 20-week, subject-by-subject study plan for the AMC CAT MCQ exam, with a memory of his progress (start date, scores, error log, weak topics, past quizzes) kept in the birkneh/amc-mcq-study-plan repository. Use when he says "let's study", asks what to study today or this week, wants an AMC quiz on a subject, reports a score or a missed topic, or needs the plan adjusted.
 ---
 
 # AMC CAT MCQ study plan
@@ -120,12 +120,44 @@ A strength, so one week aimed at Australian differences, not relearning paediatr
 - **Week 20:** One final mock early in the week, then a light review of the error log only. No new topics in the last 3 days. Sleep and logistics (exam centre, ID, timing).
 - **Pacing:** About 1.4 minutes per question. Flag and move on, and never leave blanks.
 
+## Memory
+
+The plan remembers progress between sessions in the `memory/` folder of the GitHub repository `birkneh/amc-mcq-study-plan` (default branch). The memory is the source of truth for dates, scores and weak topics: never ask for something it already holds.
+
+| File | Holds |
+|---|---|
+| `memory/progress.md` | Start date, current week, set-up checklist, weekly scores, patient group tracker, weak topics, preferences and a one-line-per-session log |
+| `memory/error-log.md` | Every missed question with its reason code, one-line fix and re-do status |
+| `memory/quiz-history.md` | Every quiz question already asked, with its answer and result |
+
+**Start of every session:**
+
+1. Read the three files. In a Claude Code session, use the local clone (pull first). Elsewhere, use `gh api repos/birkneh/amc-mcq-study-plan/contents/memory/progress.md` (and the others) or a GitHub connector. If none can be reached, ask once for the contents of `progress.md`.
+2. Work out the current week from the start date and today's date. Check whether he is on schedule against the session log and the set-up checklist.
+3. Open with a short status: the week and subject, where the last session stopped, and any error-log items or weak topics due for a re-do today.
+
+**End of every session, or whenever a score or a miss is reported:**
+
+1. Update the files: add a session log line, fill in scores and the patient group tracker, append error-log rows, record quiz results in the quiz history, update weak topics and tick the checklist.
+2. Commit with a short message such as `Memory: Week 3, cardio quiz 3/5` and push. Push to the branch the session allows. If that is not the default branch, say so plainly, because the next session reads the default branch until it is merged.
+3. If the files cannot be written (for example in a chat with no repository access), end with a fenced `Memory update` block that he can paste into the files or into the next session.
+
+**Rules for the memory:**
+
+- **Weak topic:** Any topic missed twice, or any patient group under 60%. It leaves the list after two correct answers on separate days.
+- **Spaced re-dos:** Re-quiz each error-log item at about 1, 7 and 21 days after the miss. Set Re-done to Y after the 21-day re-do is correct.
+- **No repeats:** Check the quiz history before writing questions. A re-do tests the same point with a new vignette, never the identical stem.
+- **Preferences:** When he states a preference about how to study, record it under Preferences and follow it from then on.
+- **Keep it short:** One line per session. When the session log passes about 30 lines, fold the oldest weeks into one summary line per week.
+
 ## How Claude uses this skill
 
-- **"What do I study today / this week?":** Work out the week from the start date he gives (or ask once). Name the subject block, the day's question block, and the topics to review.
-- **"Quiz me" or "quiz me on X":** Write AMC-style single-best-answer questions. Each has a clinical vignette (age, sex, setting, key findings), five options (A to E), one correct answer, and an explanation that cites the Australian guideline it follows (eTG, AMH, RANZCOG, ASCIA, Immunisation Handbook, or a national screening program). Default to 5 questions from the current block, and lean towards his gap areas. Use the quiz display tool where available.
+- **"Let's study":** Read the memory, give the status line, then offer today's plan and a quiz. Do not ask for the start date: it is in the memory.
+- **"What do I study today / this week?":** Use the current week from the memory. Name the subject block, the day's question block, the topics to review, and any re-dos that are due.
+- **"Quiz me" or "quiz me on X":** Write AMC-style single-best-answer questions. Each has a clinical vignette (age, sex, setting, key findings), five options (A to E), one correct answer, and an explanation that cites the Australian guideline it follows (eTG, AMH, RANZCOG, ASCIA, Immunisation Handbook, or a national screening program). Default to 5 questions from the current block, lean towards his gap areas, and include 1 re-do from the error log when one is due. Record the questions in the quiz history when the quiz is made.
+- **Quiz format (interactive):** One question at a time, and choosing an option reveals the answer, the explanation and the source. Build the page from `quiz-template.html` in this skill folder: copy it, change only `WEEK`, `KEY` (unique per quiz, such as `amc-w3-cardio-1`), the `Q` array, the `<title>`, the h1 and the `claude:search` meta, then publish it as a new artifact titled like "AMC Week 3 Quiz". Each `Q` item has `grp` (blueprint patient group), `topic`, `stem`, `opts` (five), `ans` (0 to 4), `why` (short HTML: why the answer is right and why the tempting options are wrong), `src` and `fix` (one line). The page tags each miss with a reason code and builds error-log rows he can paste back. Where publishing a page is not possible, run the quiz in chat the same way: show one question, wait for his letter, then reveal before showing the next.
 - **Before stating an Australian guideline fact:** Check it with a web search if it could have changed (screening ages and intervals, the NIP schedule, eTG first-line drugs).
-- **Score or missed topics reported:** Add them to the error log suggestion, name the one-line fix, and adjust the next week's weekend session.
-- **Behind schedule:** Protect the mixed phase and mocks (Weeks 16 to 20). Shorten the Child health and Population health blocks first, since those are strengths.
+- **Score or missed topics reported:** Add the rows to the error log, name the one-line fix, update weak topics, adjust the next weekend session, and save the memory.
+- **Behind schedule:** Protect the mixed phase and mocks (Weeks 16 to 20). Shorten the Child health and Population health blocks first, since those are strengths. Record the change in the session log.
 - **Style:** Concise, direct, no em dashes. Bold run-in subtitles end with a colon.
 - **Limits:** Do not reproduce textbook or question-bank content. Explain from general knowledge and point to the source chapter or guideline.
