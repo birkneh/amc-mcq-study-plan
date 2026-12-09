@@ -4,6 +4,18 @@ Every quiz question Claude has written, so questions are not repeated and missed
 
 Result: Y = correct, N = missed, blank = not reported yet.
 
+## 2026-12-09, Week 1 Australian systems part 2 (5/5)
+
+Page: inline quiz in chat (not published)
+
+| # | Patient group | Topic | Key point tested | Answer | Result |
+|---|---|---|---|---|---|
+| 1 | Population health and ethics | Notifying suspected meningococcal disease | Phone the public health unit on clinical suspicion | B | Y |
+| 2 | Population health and ethics | Material risk (Rogers v Whitaker) | Disclose risks material to this patient, however rare | C | Y |
+| 3 | Population health and ethics | Substitute decision-maker (capacity re-do) | Delirium, no ACD: appointed decision-maker outranks son | C | Y |
+| 4 | Population health and ethics | Impaired colleague | Stop the registrar operating, then mandatory notification to AHPRA | C | Y |
+| 5 | Population health and ethics | Fitness to drive after first seizure | Advise no driving, patient tells VicRoads, document | B | Y |
+
 ## 2026-12-09, Week 1 Australian systems part 1 (4/5)
 
 Page: inline quiz in chat (not published)

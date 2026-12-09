@@ -16,7 +16,7 @@ Claude reads this file at the start of every study session and updates it at the
 - [ ] AccessMedicine checked for Murtagh
 - [ ] Question bank chosen
 - [x] Australian systems read-through, part 1 (Medicare and PBS, GP gatekeeper, NIP, screening programs)
-- [ ] Australian systems read-through, part 2 (notifiable diseases, consent and capacity, Mental Health Acts)
+- [x] Australian systems read-through, part 2 (notifiable diseases, consent and capacity, Mental Health Acts)
 - [ ] Baseline 50-question mixed mock, scored by patient group
 - [ ] MCQ authorisation bought (only when ready to book)
 - [ ] eMedici official questions activated (not before Week 16)
@@ -58,6 +58,7 @@ One line per session, newest first.
 
 | Date | Week | What was done | Result | Next step |
 |---|---|---|---|---|
+| 2026-12-09 | 1 | Read-through part 2 primer (notifiable diseases, consent and capacity, Mental Health Acts, mandatory reporting, driving) and part 2 quiz | 5/5. Capacity re-do passed early | Re-do cervical interval on 10 Dec; choose question bank; baseline mock Sat 12 Dec |
 | 2026-12-09 | 1 | Read-through part 1 primer (Medicare, referrals, PBS, screening programs, NIP) and part 1 quiz | 4/5. Missed cervical screening interval | Re-do cervical interval and capacity on 10 Dec; read-through part 2; baseline mock Sat 12 Dec |
 | 2026-12-09 | 1 | Day 2 quiz (Ottawa and AF re-dos, capacity, ACD, confidentiality). Skill updated: explanations now have basic understanding tips and expanded abbreviations (PR #4). Read-through part 1 primer given. | 4/5. Both re-dos correct; missed capacity and refusal | Re-do capacity on 10 Dec; quiz on read-through part 1; part 2 on 10 Dec; baseline mock Sat 12 Dec |
 | 2026-12-08 | 1 | Australian systems quiz published (Medicare referrals, bowel screening, Shingrix, measles notification, Mental Health Act) | Score not yet reported | Report score; read-through parts 1 and 2 |
