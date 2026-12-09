@@ -4,6 +4,18 @@ Every quiz question Claude has written, so questions are not repeated and missed
 
 Result: Y = correct, N = missed, blank = not reported yet.
 
+## 2026-12-09, Week 1 day 2: re-dos and ethics (4/5)
+
+Page: inline quiz in chat (not published)
+
+| # | Patient group | Topic | Key point tested | Answer | Result |
+|---|---|---|---|---|---|
+| 1 | Adult health: Surgery | Ottawa ankle rules (re-do) | Posterior malleolar tenderness, walks 4 steps: ankle X-ray | B | Y |
+| 2 | Adult health: Medicine | AF stroke prevention (re-do) | 76, hypertension, CHA2DS2-VA 3: apixaban 5 mg bd | D | Y |
+| 3 | Population health and ethics | Capacity and refusal of treatment | Competent adult refuses amputation: respect, document, alternative care | C | N |
+| 4 | Population health and ethics | Advance care directive | Valid ACD refusing intubation binds; family can't override | C | Y |
+| 5 | Population health and ethics | Limits of confidentiality | Specific imminent threat to named person: disclose to police | C | Y |
+
 ## 2026-12-08, Week 1 Australian systems
 
 Page: https://claude.ai/artifact/G4H9sYrX5XqYr9iAirXe5v
