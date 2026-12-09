@@ -7,7 +7,7 @@ Claude reads this file at the start of every study session and updates it at the
 - **Start date (Week 1, day 1):** 2026-12-08
 - **Current week:** 1 (Set-up and baseline)
 - **Target exam date:** Not booked. Week 20 ends 2027-04-26.
-- **Question bank:** Not chosen yet
+- **Question bank:** Leaning to PassAMC (passGP, about 3,500 questions; $149 for 1 month, $495 for 6, $695 for 12). Try its demo, then buy 6 months by Fri 11 Dec. Not bought yet
 - **On schedule:** Yes
 
 ## Set-up checklist (Week 1)
