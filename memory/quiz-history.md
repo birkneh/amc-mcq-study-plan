@@ -4,6 +4,18 @@ Every quiz question Claude has written, so questions are not repeated and missed
 
 Result: Y = correct, N = missed, blank = not reported yet.
 
+## 2026-12-09, Week 1 Australian systems part 1 (4/5)
+
+Page: inline quiz in chat (not published)
+
+| # | Patient group | Topic | Key point tested | Answer | Result |
+|---|---|---|---|---|---|
+| 1 | Population health and ethics | Screening versus diagnosis | Rectal bleeding + iron deficiency after negative iFOBT: colonoscopy | D | Y |
+| 2 | Population health and ethics | Cervical screening interval | HPV not detected at 34: next CST in 5 years | D | N |
+| 3 | Population health and ethics | Specialist referral validity | Specialist-to-specialist referral lasts 3 months from first visit | C | Y |
+| 4 | Obstetrics and gynaecology | Vaccines in pregnancy (NIP) | 24 weeks: dTpa (every pregnancy) and flu now; RSV later | C | Y |
+| 5 | Population health and ethics | BreastScreen eligibility | 45, asymptomatic: free self-referral every 2 years from 40 | B | Y |
+
 ## 2026-12-09, Week 1 day 2: re-dos and ethics (4/5)
 
 Page: inline quiz in chat (not published)

@@ -15,7 +15,7 @@ Claude reads this file at the start of every study session and updates it at the
 - [ ] EPIC verification of the University of Gondar degree finished, and EPIC ID linked to the AMC
 - [ ] AccessMedicine checked for Murtagh
 - [ ] Question bank chosen
-- [ ] Australian systems read-through, part 1 (Medicare and PBS, GP gatekeeper, NIP, screening programs)
+- [x] Australian systems read-through, part 1 (Medicare and PBS, GP gatekeeper, NIP, screening programs)
 - [ ] Australian systems read-through, part 2 (notifiable diseases, consent and capacity, Mental Health Acts)
 - [ ] Baseline 50-question mixed mock, scored by patient group
 - [ ] MCQ authorisation bought (only when ready to book)
@@ -58,6 +58,7 @@ One line per session, newest first.
 
 | Date | Week | What was done | Result | Next step |
 |---|---|---|---|---|
+| 2026-12-09 | 1 | Read-through part 1 primer (Medicare, referrals, PBS, screening programs, NIP) and part 1 quiz | 4/5. Missed cervical screening interval | Re-do cervical interval and capacity on 10 Dec; read-through part 2; baseline mock Sat 12 Dec |
 | 2026-12-09 | 1 | Day 2 quiz (Ottawa and AF re-dos, capacity, ACD, confidentiality). Skill updated: explanations now have basic understanding tips and expanded abbreviations (PR #4). Read-through part 1 primer given. | 4/5. Both re-dos correct; missed capacity and refusal | Re-do capacity on 10 Dec; quiz on read-through part 1; part 2 on 10 Dec; baseline mock Sat 12 Dec |
 | 2026-12-08 | 1 | Australian systems quiz published (Medicare referrals, bowel screening, Shingrix, measles notification, Mental Health Act) | Score not yet reported | Report score; read-through parts 1 and 2 |
 | 2026-12-08 | 1 | Plan started. Week 1 warm-up quiz (consent, lithium, eclampsia, Ottawa ankle, AF). Memory set up. | 3/5. Missed Ottawa ankle rules and AF stroke prevention (both K) | Re-do Ottawa and AF on 9 Dec; Week 1 set-up checklist; baseline mock on Saturday 12 Dec |
